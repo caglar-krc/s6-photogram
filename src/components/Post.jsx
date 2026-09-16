@@ -1,5 +1,5 @@
 import { HandsClappingIcon } from "@phosphor-icons/react";
-/* İlgili dosyadan PostComment'i import et */
+import PostComment from "./PostComment"
 
 /* PostList componentı bu componenta props olarak ne gönderiyor, incele ve kodun geri kalanını buna göre düzenle. */
 export default function Post(/* burada ne olmalı? */) {
