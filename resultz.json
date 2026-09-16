@@ -1,5 +1,5 @@
 {
-  "stats": "3 passed, 4 failed out of 7",
+  "stats": "7 passed, 0 failed out of 7",
   "tests": [
     {
       "name": "PostList componentı import edilip kullanılmış mı?",
@@ -15,19 +15,19 @@
     },
     {
       "name": "Post componenti doğru propsları alıp kullanıyor mu?",
-      "state": "fail"
+      "state": "pass"
     },
     {
       "name": "Post componentı tüm postları ve clap butonlarını görüntülüyor mu?",
-      "state": "fail"
+      "state": "pass"
     },
     {
       "name": "Clap butonuna tıklandığında doğru sayıyı arttırıyor mu?",
-      "state": "fail"
+      "state": "pass"
     },
     {
       "name": "Doğru yorumları görüntülüyor mu?",
-      "state": "fail"
+      "state": "pass"
     }
   ]
 }
