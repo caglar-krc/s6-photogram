@@ -1,3 +1,9 @@
+# PROJE HAKKINDA
+
+React ile gönderi ve yorumların listelendiği bir sosyal medya arayüzü oluşturdum. Bileşenler arası props aktarımı ve useState kullanarak gönderilere alkış/beğeni sayacı özelliği ekledim.
+
+
+
 # Photogram Uygulaması
 
 Bir fotogram, kamerayla çekilmeden oluşturulan bir fotoğraf görüntüsüdür. Işık duyarlı bir yüzeyin (örneğin fotoğraf kağıdının) üzerine nesneler doğrudan yerleştirilir ve ardından ışığa maruz bırakılarak elde edilir.
